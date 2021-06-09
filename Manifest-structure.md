@@ -67,7 +67,7 @@ To make the extractor work properly, the json file must have a structure like th
     ```
 
     * ## indexerFilters
-        Each element of this field is a filter list used for searching the Algorand blockchain throw the V2 Indexer. In particular, each list contains the arguments for a single query provided to the `search_transactions()` function (more details [here](https://developer.algorand.org/docs/features/indexer/)). <br/>
+        Each element of this field is a filter list used for searching the Algorand blockchain throw the V2 Indexer. In particular, each list contains the arguments for a single query provided to the `search_transactions()` function (more details [here](https://developer.algorand.org/docs/features/indexer/)). The only exception is the `next_page` field, which it must not be present in any of these lists. <br/>
         Every filter list must have the following structure:
         ```json 
         [
@@ -81,7 +81,6 @@ To make the extractor work properly, the json file must have a structure like th
         * **type**: Type of the `indexer.search_transactions()` argument.
         
         In order to generate the xes log, the combination of transaction sets resulting from queries to the indexer will be used.
-    <br/>
 
     * ## logMappings
         A list of dictionaries with the following structure:
