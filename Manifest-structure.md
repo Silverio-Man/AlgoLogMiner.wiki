@@ -170,7 +170,7 @@ To make the extractor work properly, the json file must have a structure like th
         * **key**: Value position within transaction. Use `.` to access nested fields;
         * **type**: Type of the xes attribute.
 
-        If the key field is not present in the transaction or the extracted value doesn't correspont to any switch case, the attribute is not generated.
+        If the key field is not present in the transaction or the extracted value doesn't correspond to any switch case, the attribute is not generated.
 
     * ### selector
         Extracts a value from a transaction and compares it to the declared switch case. The xes attribute will contain the expanded value corresponding to the case.
